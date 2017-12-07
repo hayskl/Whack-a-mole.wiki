@@ -7,7 +7,6 @@ The change in state for in all three levels is predominately determined by the g
 
 ![Shift Register](https://github.com/hayskl/Whack-a-mole/blob/master/Random%20Number%20Generator%20(1).png)
 
-**Linear Feedback Register**
 ## Point Accumulation
 ## 7 Segment Displays
 ## LCD Display Prompts
