@@ -44,7 +44,7 @@ The timer operated on fairly simple logic. If player pushed a button correctly, 
 ## Random Number Generator
 The change in state for in all three levels is predominately determined by the generation of a random number. For this random number generation, an 8 bit linear feedback register was used. These registers create pseudo-random numbers by incorporating XNOR gates between the different register bits. The register was chosen to be 8 bit so that the number of states would not be limited by the size of the random number. In the final design, a 3 bit random number was sufficient for transitioning between the varying state, so the index specification "(2 downto 0)" was used in conjunction with the changing random number. A component diagram of the linear feedback register is shown below.
 
-![Shift Register](https://github.com/hayskl/Whack-a-mole/blob/master/Random%20Number%20Generator%20(1).png)
+![Shift Register](https://github.com/hayskl/Whack-a-mole/blob/master/Random%20Number%20Generator%20(2).png)
 
 ## Point Accumulation
 The point system was created using two separate signals called points_1 and points_2. Each signal represents a digit of the score. When the player pushes a button correctly, the points_1 signal will increase by 1. If the points_1 signal reaches a value of "1010" or 10 in binary, the points_1 signal changes to "0000", and the points_2 signal increases by 1. If the points_2 signal reaches 10, then the player has scored 100 points and won the game. The value of both signals changes to "1111" or "F" for finished.
