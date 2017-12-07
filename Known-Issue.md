@@ -4,4 +4,6 @@ The bug is only triggered when a button is pressed. If the player provides no in
 
 Each member of the team spent 5 hours if not more on trying to resolve this issue but ultimately could not. Due to the lack of a pattern in the appearance of the issue, it is suspected that there is some sort of logic issue between the main finite state machine and the random number generated from the shift register code. The LCD screen will also oscillate between the "Begin" and "Play" prompts. It could be possible that some sort of feedback delay causes an issue with switching states. Two mechanisms are present in the code for switching states, the internal timer and correctly pushing a button. A delay may cause conflict between them, even though the button press is given priority over the timer, resulting in the game taking on multiple states that vary depending on the random number generator.
 
+One possible solution could be to find a new method of random number generation since this issue started to occur when the random number generator was incorporated into the game. Another possible solution could be to implement some other input device that could give potentially less delay than the push buttons on the DE-2 board.
+
 Fortunately, if this issue ever occurs, the reset switch will always take the player back to the beginning of the game, allowing them to continue playing.
