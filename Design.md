@@ -1,5 +1,20 @@
 ## Overview
+![Game Levels](https://github.com/hayskl/Whack-a-mole/blob/master/Game%20Levels%20(1).png)
 ## Level 1
+| Current State |    LED On     | Random Number Value | New State |
+| ------------- | ------------- | ------------------- | --------- |
+|      A        |      1        |         0,1,2       |     B     |
+|      A        |      1        |         3,4,5       |     C     |
+|      A        |      1        |          6,7        |     D     |
+|      B        |      2        |         0,1,2       |     A     |
+|      B        |      2        |         3,4,5       |     C     |
+|      B        |      2        |          6,7        |     D     |
+|      C        |      3        |         0,1,2       |     A     |
+|      C        |      3        |         3,4,5       |     B     |
+|      C        |      3        |          6,7        |     D     |
+|      D        |      4        |         0,1,2       |     A     |
+|      D        |      4        |         3,4,5       |     B     |
+|      D        |      4        |          6,7        |     C     |
 ## Level 2 and 3
 ## Timer
 ## Random Number Generator
