@@ -6,6 +6,8 @@ The goal of the Whack-a-Mole game is to reach 100 points. The play gains points 
 The game is organized into multiple levels. The first level is while the player has accumulated 20 or few points. In this level, the player has 5 seconds to hit one of four potential push buttons to gain a point before the next LED lights up. This state is the easiest, since the player only has to keep track of one LED at a time. Also, if the player has not scored in this state, the LCD screen prompts the player to begin the game. Once the player reaches 20 points, they move to the second level. In this level, a second active LED is added. When the player reaches 40 points, they enter the final level. The player has only one second before to press a button before the arrangement of active LEDs changes. Once the player reaches 100 points, they achieve victory and are prompted that the game has ended. The player can then reset the game if they choose to play again. A summary of the level progression structure is shown in the diagram below.
 
 ![Game Levels](https://github.com/hayskl/Whack-a-mole/blob/master/Game%20Levels%20(1).png)
+
+The game operates as a Finite State Machine (FSM) at all three levels. The states the Whack-a-mole FSM can exist in change between Level 1 and Levels 2 and 3, so they will be discussed separately.
 ## Level 1
 In the first level, the change in state is triggered by two possibilities: the player providing correct input or the 5 second timer running out. The new state is solely reliant on the random number from the the random number generator. The state table for this level can be seen below.
 
