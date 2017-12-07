@@ -1,1 +1,1 @@
-We done most of the code from scratch.
+We done most of the code from scratch. All of DesignP2 is code that we did on our own. We got help figuring out how to reference another file into the file from Nick Wayne. Nick also helped us by sending us the seg and lfsr
