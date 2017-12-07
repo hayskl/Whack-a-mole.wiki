@@ -13,5 +13,7 @@ Welcome to the Whack-a-mole wiki! Different pages can be navigated to through th
 * [Known Issue](https://github.com/hayskl/Whack-a-mole/wiki/Known-Issue)
 * [Intellectual Property](https://github.com/hayskl/Whack-a-mole/wiki/Intellectual-Property)
 * [Contributions](https://github.com/hayskl/Whack-a-mole/wiki/Contributions)
+     * [Kylie](https://github.com/hayskl/Whack-a-mole/wiki/Contributions#kylie)
+     * [Christina](https://github.com/hayskl/Whack-a-mole/wiki/Contributions#christina)
 * [Conclusion](https://github.com/hayskl/Whack-a-mole/wiki/Conclusion)
 * [References](https://github.com/hayskl/Whack-a-mole/wiki/References)
