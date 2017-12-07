@@ -1,1 +1,1 @@
-We done most of the code from scratch. All of DesignP2 is code that we did on our own. We got help figuring out how to reference another file into the file from Nick Wayne. Nick also helped us by sending us the seg and lfsr
+We done most of the code from scratch. WhackAMole consists of two main parts, the CNT process is what we coded on our own as well as the signals the go into it. We got help figuring out how to reference another file into the file from Nick Wayne. Nick also helped us by sending us the seg and lfsr
