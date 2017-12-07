@@ -1,1 +1,17 @@
-Welcome to the Whack-a-mole wiki!
+Welcome to the Whack-a-mole wiki! Different pages can be navigated to through the sidebar or from this home page.
+
+* [Introduction](https://github.com/hayskl/Whack-a-mole/wiki/Introduction)
+* [Design](https://github.com/hayskl/Whack-a-mole/wiki/Design)
+     *  [Overview](https://github.com/hayskl/Whack-a-mole/wiki/Design#overview)
+     *  [Level 1](https://github.com/hayskl/Whack-a-mole/wiki/Design#level-1)
+     *  [Level 2 and 3](https://github.com/hayskl/Whack-a-mole/wiki/Design#level-2-and-3)
+     *  [Timer](https://github.com/hayskl/Whack-a-mole/wiki/Design#timer)
+     *  [Random Number Generator](https://github.com/hayskl/Whack-a-mole/wiki/Design#random-number-generator)
+     *  [Point Accumulation](https://github.com/hayskl/Whack-a-mole/wiki/Design#point-accumulation)
+     *  [7 Segment Displays](https://github.com/hayskl/Whack-a-mole/wiki/Design#7-segment-displays)
+     *  [LCD Display Prompts](https://github.com/hayskl/Whack-a-mole/wiki/Design#lcd-display-prompts)
+* [Known Issue](https://github.com/hayskl/Whack-a-mole/wiki/Known-Issue)
+* [Intellectual Property](https://github.com/hayskl/Whack-a-mole/wiki/Intellectual-Property)
+* [Contributions](https://github.com/hayskl/Whack-a-mole/wiki/Contributions)
+* [Conclusion](https://github.com/hayskl/Whack-a-mole/wiki/Conclusion)
+* [References](https://github.com/hayskl/Whack-a-mole/wiki/References)
