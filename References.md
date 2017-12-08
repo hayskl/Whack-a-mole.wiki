@@ -1,3 +1,3 @@
-We only got code from 1 site and it was to help with our game LCD displays, the link for that is below.
+We got code from the following site to help with our LCD display:
 
 http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
